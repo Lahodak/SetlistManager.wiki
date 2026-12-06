@@ -11,22 +11,24 @@
 ---
 
 ## Anotace
-Práce se zabývá modernizací správy a tvoření tradičních fyzických Setlistů. V protokolu je popsán celý průběh vývoje a přemýšlení za systémem SetlistManager, který má sloužit kapelám či sólovým interpretům jakožto nástroj pro lepší práci s repertoárem používaným při živém vystupování. Na práci je hleděno i z většího horizontu, jelikož pokrývá též tématiku rozšiřitelnosti, testování a nasazení.
+Práce se zabývá modernizací správy a tvoření tradičních fyzických setlistů. V protokolu je popsán celý průběh vývoje a přemýšlení za systémem SetlistManager, který má sloužit kapelám či sólovým interpretům jakožto nástroj pro lepší práci s repertoárem používaným při živém vystupování. Výsledkem je plně funkční aplikace založená na moderních standardech, včetně implementace automatizovaného testování a CI/CD procesů pro plynulé nasazení do produkčního prostředí. Vytvořené řešení tak představuje digitální alternativu, která výrazně zefektivňuje přípravu hudebních vystoupení.
 
 **Klíčová slova:** Aplikace, Automatizace, Efektivita, Kreativita, Setlist
 
 ## Annotation
-anotace v anglickém jazyce
+This thesis focuses on the modernization of traditional physical setlist management and creation. It describes the entire development process and the rationale behind the SetlistManager system, which serves bands and solo performers as a tool for more efficient management of live performance repertoire. The final product is a fully functional application built on modern standards, including the implementation of automated testing and CI/CD processes for seamless deployment into production. The created platform provides a digital alternative that significantly streamlines the preparation of musical performances.
 
-**Keywords:** Appliation, Automation, Creativity, Effectivity, Setlist
+**Keywords:** Application, Automation, Creativity, Efficiency, Setlist
 
 ---
 
 # 1 Úvod a cíl práce
 
-SetlistManager je aplikace vyvinutá s cílem zjednodušit hudebním uskupením práci s obsahem živých vystoupení. Klíčovou součástí každé této akce je setlist neboli seřazený seznam písní s doplňujícími informacemi jako je tónina, tempo či nějaké diagramy. Často jsou vytvářeny necelých pár minut před samotným nástupem na pódium a jejich autoři si ve valné většině případů neuvědomují, že právě toto konání vede k častému opakování repertoáru napříč vystoupeními, což nemusí být žádoucí. Nepromyšlená struktura po sobě jdoucích písní též může znepříjemnit synchronizaci s případným osvětlením, vyměňování nástrojů či audiovizuálním podkresem.
+Současná hudební produkce již není pouze o prostém hraní na hudební nástroj na pódiu. Je kladen větší důraz na přesné načasování, koordinaci a strukturovaný průběh vystoupení. Koncerty jsou také pečlivě plánovány, aby byla zajištěna jejich plynulost a kvalita.
 
-Cílem této práce bude vytvořit řešení, které zlepšuje efektivitu práce s repertoárem a napomáhá udržet si jistou svěžest, či svobodu pro experimentaci, do pravidelného tvoření setlistů a jejich správy.
+SetlistManager je aplikace vyvinutá s cílem zjednodušit hudebním uskupením práci s obsahem živých vystoupení. Klíčovou součástí každé hudební produkce je setlist neboli seřazený seznam písní s doplňujícími informacemi jako je tónina, tempo či diagramy. Často jsou vytvářeny jen několik minut před samotným nástupem na pódium, což může vést k častému nechtěnému opakování repertoáru napříč vystoupeními. Nepromyšlená struktura po sobě jdoucích písní též může znepříjemnit synchronizaci s případným osvětlením, vyměňování nástrojů či audiovizuálním podkresem.
+
+Cílem práce je vytvořit řešení, které zefektivňuje správu repertoáru a zároveň umožňuje zachovat jistou svěžest a prostor pro experimentaci při pravidelném vytváření setlistů.
 
 ---
 
@@ -37,4 +39,4 @@ Cílem této práce bude vytvořit řešení, které zlepšuje efektivitu práce
 * **[5. Nasazení](5.-Nasazení)**
 * **[6. Testování](6.-Testování)**
 * **[7. Závěr](7.-Závěr)**
-* **[8. Seznam použitých zdrojů a příloh](8.-Seznam-použitých-zdrojů-a-příloh)**
+* **[8. Seznam použitých zdrojů](8.-Seznam-použitých-zdrojů)**
