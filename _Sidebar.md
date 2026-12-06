@@ -6,4 +6,4 @@
 * **[5. Nasazení](5.-Nasazení)**
 * **[6. Testování](6.-Testování)**
 * **[7. Závěr](7.-Závěr)**
-* **[8. Seznam použitých zdrojů a příloh](8.-Seznam-použitých-zdrojů-a-příloh)**
+* **[8. Seznam použitých zdrojů](8.-Seznam-použitých-zdrojů)**
