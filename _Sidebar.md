@@ -1,6 +1,5 @@
 ### SetlistManager – Dokumentace
-* **[Úvodní strana (Home)](Home)**
-* **[1. Úvod a cíl práce](1.-Úvod-a-cíl-práce)**
+* **[1. Úvod a cíl práce (Home)](Home)**
 * **[2. Analýza](2.-Analýza)**
 * **[3. Návrh](3.-Návrh)**
 * **[4. Implementace](4.-Implementace)**
